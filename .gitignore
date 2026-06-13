@@ -1,0 +1,12 @@
+# C++ files
+*.cpp
+
+# Python files
+*.py
+
+# Compiled executables
+m
+
+# Python cache
+__pycache__/
+*.pyc
